@@ -62,7 +62,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "bootstrap", "~> 5.3.0"
+gem "bootstrap", "~> 5.3.8"
 gem "sassc-rails"
 gem "devise"
 gem "redis", "~> 5.0"
